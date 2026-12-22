@@ -1,0 +1,6 @@
+target/
+bin/
+*.class
+.idea/
+.vscode/
+src/main/java/META-INF/

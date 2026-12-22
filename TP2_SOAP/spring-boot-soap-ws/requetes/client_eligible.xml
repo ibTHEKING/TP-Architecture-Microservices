@@ -1,0 +1,12 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:loan="http://www.example.com/soap/ws/loanEligibility">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <loan:CustomerRequest>
+         <loan:customerName>Ibrahim</loan:customerName>
+         <loan:age>35</loan:age>
+         <loan:yearlyIncome>300000</loan:yearlyIncome>
+         <loan:cibilScore>700</loan:cibilScore>
+         <loan:employmentMode>Salarie</loan:employmentMode>
+      </loan:CustomerRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
