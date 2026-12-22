@@ -18,7 +18,6 @@ public class SoapClient {
 
 	public Acknowledgement getLoanStatus(CustomerRequest request) {
 		template = new WebServiceTemplate(marshaller);
-		// Service SOAP du TP precedent (port 8090 sur ce poste, 8080 etant occupe)
 		Acknowledgement acknowledgement = (Acknowledgement) template.marshalSendAndReceive("http://localhost:8090/ws",
 				request);
 		return acknowledgement;
